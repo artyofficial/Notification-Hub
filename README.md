@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 # 🌧️ Notification Hub 🌧️
 
@@ -6,7 +6,7 @@
 
 ## 📖 What is Notification Hub?
 
-**Notification Hub** is a real-time alert system that monitors popular gambling platforms for **rain events** which are random giveaways where sites drop free money directly into chat.
+**Notification Hub** is a real-time alert system that monitors popular gambling platforms for **rain events**, which are random giveaways where sites drop free money directly into chat.
 
 🔔 The moment a rain starts, our bot detects it within seconds and sends you an instant notification via Discord. No more refreshing pages or missing out on free rewards.
 
@@ -16,21 +16,28 @@
 
 | Speed | Free | Coverage | Uptime |
 |:---:|:---:|:---:|:---:|
-| **< 30 Seconds** | **No Requirements** | **20+ Platforms** | **99.9% Uptime** |
+| **< 30 Seconds** | **No Requirements** | **28+ Platforms** | **99.9% Uptime** |
 
 ---
 
 ## 🌐 Supported Sites
 
-| 💲 SkinRave | 🤠 BanditCamp | 💎 CSGOGem |
+| 💲 SkinRave | 🪄 RustMagic | ⬆️ CSGOBig |
 |:---:|:---:|:---:|
-| ⬆️ CSGOBig | 🪄 RustMagic | ⏫ Upgrader |
+| 💎 CSGOGem | ⏫ Upgrader | 🤠 BanditCamp |
 | 🧃 JuiceGG | 🌧️ RainGG | 🐔 ChickenGG |
 | 📦 UnboxGG | 🪂 CSDrop | ⚔️ ClashGG |
 | 💰 LuxDrop | 🥇 GoldPump | 🎮 SkinFans |
 | 🎁 Lootbox | 🔧 RustEasy | 🏆 CSGOWin |
 | 👑 EmpireDrop | 🦘 Roobet | ♻️ WasteGG |
-| 🎲 Rollbux | 💀 CS2Reaper | and more! |
+| 🎲 Rollbux | 💀 CS2Reaper | 🥶 ColdGG |
+| ✨ CSGOMagic | 🛡️ Raided | 💎 CSGORuby |
+
+<p align="center">
+
+**🚀 More coming soon!**
+
+</p>
 
 ---
 
