@@ -16,7 +16,7 @@
 
 | Speed | Free | Coverage | Uptime |
 |:---:|:---:|:---:|:---:|
-| **< 30 Seconds** | **No Requirements** | **28+ Platforms** | **99.9% Uptime** |
+| **< 30 Seconds** | **No Requirements** | **25+ Platforms** | **99.9% Uptime** |
 
 ---
 
